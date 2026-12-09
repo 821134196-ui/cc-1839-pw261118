@@ -1,0 +1,18 @@
+{
+  "version": "v2",
+  "name": "new-unit-dictionary-2026",
+  "note": "新版字典：换版端可以接受本字典；但旧证书核验仍按 v1 归属判断。同名缩写 chi/cun/zhang 的尺度已改变，chi-legacy/cun-legacy 是为合法迁移保留的等价尺度。",
+  "canonical_dimension": "length",
+  "canonical_unit": "m",
+  "units": {
+    "m":           { "dim": "length", "factor": "1",     "label": "米（尺度未变）" },
+    "cm":          { "dim": "length", "factor": "1/100",  "label": "厘米（尺度未变，同名合法等价）" },
+    "mm":          { "dim": "length", "factor": "1/1000", "label": "毫米（尺度未变）" },
+    "chi":         { "dim": "length", "factor": "3/10",  "label": "市尺（新版重定义为 0.3 m；与 v1 同名异量）" },
+    "cun":         { "dim": "length", "factor": "3/100",  "label": "市寸（新版 0.03 m；与 v1 同名异量）" },
+    "zhang":       { "dim": "length", "factor": "3",      "label": "市丈（新版 3 m；与 v1 同名异量且无授权迁移规则）" },
+    "li":          { "dim": "length", "factor": "500",    "label": "市里（尺度未变）" },
+    "chi-legacy":  { "dim": "length", "factor": "1/3",    "label": "旧市尺尺度保留单元（v1 chi 的合法迁移目标）" },
+    "cun-legacy":  { "dim": "length", "factor": "1/30",   "label": "旧市寸尺度保留单元（v1 cun 的合法迁移目标）" }
+  }
+}

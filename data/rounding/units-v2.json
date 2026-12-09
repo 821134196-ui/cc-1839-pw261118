@@ -1,0 +1,8 @@
+{
+  "version": "v2",
+  "name": "rounding-collision-new",
+  "note": "取整碰撞反例专用新字典：1 rnew = 5 规范单位。5 rold 精确迁移为 2 rnew；6 rold 为 12/5 rnew，截断取整后同为 2。",
+  "units": {
+    "rnew": { "dim": "length", "factor": "5", "label": "取整碰撞新单位" }
+  }
+}

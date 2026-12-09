@@ -1,0 +1,8 @@
+{
+  "version": "v1",
+  "name": "rounding-collision-old",
+  "note": "取整碰撞反例专用旧字典：1 rold = 2 规范单位。",
+  "units": {
+    "rold": { "dim": "length", "factor": "2", "label": "取整碰撞旧单位" }
+  }
+}

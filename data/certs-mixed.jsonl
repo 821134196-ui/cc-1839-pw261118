@@ -1,0 +1,11 @@
+{"id":"C-CONTINUE-START","version":"v1","unit":"cm","value":"100","dim":"length","expected":"1"}
+{"id":"C-BAD-JSON","version":"v1","unit":"chi",
+{"id":"C-BAD-VERSION","version":"v9","unit":"cm","value":"1"}
+{"id":"C-BAD-UNIT","version":"v1","unit":"furlong","value":"1"}
+{"id":"C-BAD-RATIONAL","version":"v1","unit":"cm","value":"abc"}
+{"id":"C-BAD-DIM","version":"v1","unit":"cm","value":"100","dim":"mass"}
+{"id":"C-MISSING-VERSION","unit":"cm","value":"1"}
+{"id":"C-BAD-EXPECTED","version":"v1","unit":"cm","value":"100","expected":"??"}
+{"id":"C-CONTINUE-AFTER-BAD","version":"v1","unit":"chi","value":"3","dim":"length","expected":"1"}
+{"id":"C-TRAP-ACCEPT-MIXED","version":"v1","unit":"chi","value":"3","expected":"9/10"}
+{"id":"C-CONTINUE-END","version":"v2","unit":"chi","value":"10","dim":"length","expected":"3"}

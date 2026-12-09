@@ -1,0 +1,13 @@
+{"id":"C-STABLE-CM","version":"v1","unit":"cm","value":"100","dim":"length","expected":"1","note":"同名且尺度相同：100 cm = 1 m，两版结论一致"}
+{"id":"C-OLD-CHI-OK","version":"v1","unit":"chi","value":"3","dim":"length","expected":"1","note":"旧证书：3 旧尺 = 3*1/3 = 1 m；按 v1 有效，按 v2 同名尺会误判为 9/10（误拒）"}
+{"id":"C-TRAP-ACCEPT","version":"v1","unit":"chi","value":"3","dim":"length","expected":"9/10","note":"陷阱证书：真实物理量是 1 m，与期望 9/10 不符；但若用 v2 的 chi=3/10 则 3*3/10=9/10 恰好通过——同名异量导致的误接受"}
+{"id":"C-OLD-CUN","version":"v1","unit":"cun","value":"10","dim":"length","expected":"1/3","note":"10 旧寸 = 10/30 = 1/3 m；v2 同名 cun 尺度 3/100 会给出 3/10"}
+{"id":"C-LI-2","version":"v1","unit":"li","value":"2","dim":"length","expected":"1000","note":"2 里 = 1000 m，尺度两版一致"}
+{"id":"C-NEG-MM","version":"v1","unit":"mm","value":"-2","dim":"length","expected":"-1/500","note":"带符号有理量：-2 mm = -1/500 m"}
+{"id":"C-TOL-OK","version":"v1","unit":"cm","value":"99","dim":"length","expected":"1","tolerance":"1/100","note":"精确值 99/100，与 1 差 1/100，容差含端点，判有效"}
+{"id":"C-TOL-FAIL","version":"v1","unit":"cm","value":"98","dim":"length","expected":"1","tolerance":"1/100","note":"差 2/100 > 1/100，判无效"}
+{"id":"C-V2-CHI","version":"v2","unit":"chi","value":"10","dim":"length","expected":"3","note":"新版证书必须按 v2 归属：10*3/10 = 3 m；若误用 v1 chi 会得到 10/3"}
+{"id":"C-V2-CHI-LEGACY","version":"v2","unit":"chi-legacy","value":"3","dim":"length","expected":"1","note":"新字典中的保留尺度单元，合法迁移目标，3 chi-legacy = 1 m"}
+{"id":"C-V2-CUN","version":"v2","unit":"cun","value":"10","dim":"length","expected":"3/10","note":"新版市寸：10*3/100 = 3/10 m"}
+{"id":"C-ZHANG-CONFLICT","version":"v1","unit":"zhang","value":"1","dim":"length","expected":"10/3","note":"v1 旧丈 = 10/3 m；v2 同名 zhang = 3 m；无授权迁移规则，只冲突"}
+{"id":"C-V2-ZHANG","version":"v2","unit":"zhang","value":"1","dim":"length","expected":"3","note":"新版丈证书按 v2 判有效"}
